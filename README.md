@@ -2,6 +2,8 @@
 
 Everyday Tasks is a Flutter app for gig workers on Android and iOS. Plan deliveries, client work, and other jobs in one list, with the nearest deadlines first.
 
+**[Watch the app preview on YouTube](https://youtube.com/shorts/xWZHqZYQzQA?feature=share)** 
+
 **[Download Debug APK](https://drive.google.com/file/d/1v7h_Usi7CtlYoL6x8_0M2kGIT129_ayI/view?usp=sharing)**
 
 On Android 7.0 or newer, tap **Download** in Google Drive, then open the APK to install Everyday Tasks. Use a test account and sample tasks when trying the app.
