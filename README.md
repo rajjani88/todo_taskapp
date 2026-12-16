@@ -2,6 +2,10 @@
 
 Everyday Tasks is a Flutter app for gig workers on Android and iOS. Plan deliveries, client work, and other jobs in one list, with the nearest deadlines first.
 
+**[Download the Android debug APK from Google Drive](https://drive.google.com/file/d/1v7h_Usi7CtlYoL6x8_0M2kGIT129_ayI/view?usp=sharing)**
+
+On Android 7.0 or newer, tap **Download** in Google Drive, then open the APK to install Everyday Tasks. Use a test account and sample tasks when trying the app.
+
 ## Features
 
 - Register, log in, and reset your password with Firebase Authentication.
@@ -49,13 +53,13 @@ Everyday Tasks is a Flutter app for gig workers on Android and iOS. Plan deliver
 
 The app uses Riverpod for state management. The [source](lib/) separates domain logic, repositories, application state, and Material UI. Run `flutter analyze` and `flutter test` after setup.
 
-## Android debug APK
+## Build your own Android debug APK
 
-To test on Android 7.0 or newer, build and install the debug APK on a connected device or emulator.
+After setup, build and install the APK on a connected Android device or emulator.
 
 ```sh
 flutter build apk --debug
 adb install -r build/app/outputs/flutter-apk/app-debug.apk
 ```
 
-APKs and local Firebase settings are excluded from Git. For public testing, use a dedicated test Firebase project and attach the APK as `everyday-tasks-debug.apk` to a GitHub Release. The APK contains the Firebase client configuration used to build it.
+APKs and local Firebase settings are excluded from Git. Each APK includes the Firebase client configuration used to build it.
